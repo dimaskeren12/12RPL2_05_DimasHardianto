@@ -1,0 +1,54 @@
+[12-Dec-2025 07:10:50 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APP_NAME" in C:\laragon\www\Pkl\cetak_pdf.php:58
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\Pkl\cetak_pdf.php on line 58
+[12-Dec-2025 07:10:52 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APP_NAME" in C:\laragon\www\Pkl\cetak_pdf.php:58
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\Pkl\cetak_pdf.php on line 58
+[12-Dec-2025 07:35:00 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APP_NAME" in C:\laragon\www\Pkl\cetak_pdf.php:58
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\Pkl\cetak_pdf.php on line 58
+[12-Dec-2025 07:35:10 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APP_NAME" in C:\laragon\www\Pkl\cetak_pdf.php:58
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\Pkl\cetak_pdf.php on line 58
+[12-Dec-2025 07:40:17 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APP_NAME" in C:\laragon\www\Pkl\cetak_pdf.php:67
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\Pkl\cetak_pdf.php on line 67
+[12-Dec-2025 07:40:24 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APP_NAME" in C:\laragon\www\Pkl\cetak_pdf.php:67
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\Pkl\cetak_pdf.php on line 67
+[12-Dec-2025 07:40:25 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APP_NAME" in C:\laragon\www\Pkl\cetak_pdf.php:67
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\Pkl\cetak_pdf.php on line 67
+[12-Dec-2025 14:43:11 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:44:13 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:44:14 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:44:14 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:49:16 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:49:17 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:49:43 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:49:48 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:51:08 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:55:58 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:56:01 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:56:02 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[12-Dec-2025 14:56:02 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\laragon\www\Pkl\cetak_pdf.php on line 23
+[17-Dec-2025 09:36:16 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:34 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:34 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:35 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:35 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:35 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:35 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:35 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:36 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:36 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:36 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:36 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
+[17-Dec-2025 09:36:36 Asia/Jakarta] Logo not found at: C:\laragon\www\Pkl/../assets/Logo Sentra Herbal.png
